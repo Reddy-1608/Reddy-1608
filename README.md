@@ -27,7 +27,7 @@ guardrails, each shipped with an evaluation harness, tests and CI.
 | [**AI Research Agent**](https://github.com/Reddy-1608/research-agent-plus) | Summarises papers, finds research gaps, writes a cited report | LangGraph pipeline · automatic citation verification |
 | [**Multimodal RAG**](https://github.com/Reddy-1608/multimodal-rag-plus) | Answers questions over PDFs with text, tables and charts | Vision captions · modality router · exact table maths with pandas |
 | [**Legal AI Assistant**](https://github.com/Reddy-1608/legal-ai-assistant-plus) | Explainable contract risk review | Clause classification · risk rules + LLM explanations · precision / recall |
-| [**Credit Card Fraud Detection**](https://github.com/Reddy-1608/credit-card-fraud-detection) | Fraud detection on 284,807 real transactions (0.17% fraud) | Imbalanced learning · 4-model comparison · PR-AUC · cost model |
+| [**Credit Card Fraud Detection**](https://github.com/Reddy-1608/credit-card-fraud-detection) | Fraud detection on 284,807 real transactions (0.17% fraud) | 4-model comparison · time-based test · **PR-AUC 0.82, 5 false alarms vs. 1,101 for the baseline** |
 | [**Python Mini Projects**](https://github.com/Reddy-1608/python-mini-projects) | Face recognition, voice weather, text-to-speech, PDF and image tools | OpenCV · REST APIs · tested CLI tools |
 
 The LLM projects run **offline, with a free local model (Ollama) or OpenAI**; every repo has a test suite running on GitHub Actions.
