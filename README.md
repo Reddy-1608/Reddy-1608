@@ -32,7 +32,7 @@ guardrails, each shipped with an evaluation harness, tests and CI.
 
 The LLM projects run **offline, with a free local model (Ollama) or OpenAI**; every repo has a test suite running on GitHub Actions.
 
-**Also built:** Mortgage Loan Size Variation Analysis (HMDA 2024, regression) · Fake News Detection System ·
+**Also built:** [Mortgage Loan Size Analysis](https://github.com/Reddy-1608/mortgage-loan-size-analysis) (HMDA 2024, 383,577 records, regression explaining 68.3% of loan size variation) · Fake News Detection System ·
 WasteWorks (AI + blockchain) · AI Guardrails with a local tiny LLM
 
 ---
